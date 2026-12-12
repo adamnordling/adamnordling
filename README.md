@@ -1,59 +1,57 @@
-
-<h3 align="center">Hi there 👋</h3>
+<h1 align="center">Adam Nordling</h1>
 
 <p align="center">
-  I'm <b>Adam</b>, a software engineer with an MSc in Software Technology and a BSc in Network Security.
+  Software engineer in Växjö, Sweden. MSc in Software Technology, BSc in Network Security.<br />
+  I like taking things all the way from idea to something that runs, with security in mind from the start.
 </p>
 
 <p align="center">
-  💻 <b>software engineer</b> | 🛠️ building <b><a href="https://opennutrition.adamnordling.se/" target="_blank" rel="noopener noreferrer">an upcoming application</a></b> | 💬 connect on <b><a href="https://www.linkedin.com/in/adamnordling/" target="_blank" rel="noopener noreferrer">LinkedIn</a></b>
+  <a href="https://www.linkedin.com/in/adamnordling/">LinkedIn</a>
+</p>
+
+<br />
+
+<h2 align="center"><a href="https://adamnordling.se">adamnordling.se</a></h2>
+
+<p align="center">
+  My portfolio: the projects, studies and work behind this profile.
 </p>
 
 <p align="center">
-  <a href="https://adamnordling.se" target="_blank" rel="noopener noreferrer">adamnordling.se</a>
+  <a href="https://adamnordling.se">
+    <img src="https://img.shields.io/badge/Visit_my_portfolio-%E2%86%92-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Visit my portfolio" height="36" />
+  </a>
 </p>
 
+<br />
 
+<table align="center">
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center"><a href="https://everything.adamnordling.se">Everything</a></h3>
+      <p align="center">A suite of browser tools that run on your own device. TypeScript, Vite, WebAssembly.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center"><a href="https://opennutrition.adamnordling.se">OpenNutrition</a></h3>
+      <p align="center">A free, open source nutrition tracker built to show the full picture.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center"><a href="https://arxiv.org/abs/2606.10938">Master's thesis</a></h3>
+      <p align="center">Selecting trajectories for data augmentation. Python, Optuna, UMAP.</p>
+    </td>
+  </tr>
+</table>
 
----
-
+<br />
 
 <p align="center">
-  <!-- Core Languages -->
-  <img src="https://img.shields.io/badge/-Python-000?logo=python" alt="Python" />
-  <img src="https://img.shields.io/badge/-Java-000?logo=openjdk" alt="Java" />
-  <img src="https://img.shields.io/badge/-JavaScript-000?logo=javascript" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/-TypeScript-000?logo=typescript" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/-Bash-000?logo=gnubash" alt="Bash" />
-  <img src="https://img.shields.io/badge/-SQL-000?logo=mysql" alt="SQL" />
-  <img src="https://img.shields.io/badge/-C%2B%2B-000?logo=cplusplus" alt="C++" />
-  <img src="https://img.shields.io/badge/-C-000?logo=c" alt="C" />
-  <img src="https://img.shields.io/badge/-CUDA-000?logo=nvidia" alt="CUDA" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cts%2Cjs%2Ccpp%2Cc%2Cbash%2Cnodejs%2Cexpress%2Cangular%2Cflask%2Cmongodb%2Cmysql%2Ctensorflow%2Cdocker%2Cgit%2Cgitlab%2Clinux&perline=9&theme=dark" />
+    <img alt="Python, Java, TypeScript, JavaScript, C++, C, Bash, Node.js, Express, Angular, Flask, MongoDB, MySQL, TensorFlow, Docker, Git, GitLab, Linux" src="https://skillicons.dev/icons?i=py%2Cjava%2Cts%2Cjs%2Ccpp%2Cc%2Cbash%2Cnodejs%2Cexpress%2Cangular%2Cflask%2Cmongodb%2Cmysql%2Ctensorflow%2Cdocker%2Cgit%2Cgitlab%2Clinux&perline=9&theme=light" />
+  </picture>
 </p>
 
-<p align="center">
-  <!-- Web, Frameworks & AI -->
-  <img src="https://img.shields.io/badge/-Node.js-000?logo=nodedotjs" alt="Node.js" />
-  <img src="https://img.shields.io/badge/-Express-000?logo=express" alt="Express" />
-  <img src="https://img.shields.io/badge/-Angular-000?logo=angular" alt="Angular" />
-  <img src="https://img.shields.io/badge/-Flask-000?logo=flask" alt="Flask" />
-  <img src="https://img.shields.io/badge/-TensorFlow-000?logo=tensorflow" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/-Keras-000?logo=keras" alt="Keras" />
-  <img src="https://img.shields.io/badge/-Scikit--Learn-000?logo=scikitlearn" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/-Pandas-000?logo=pandas" alt="Pandas" />
-  <img src="https://img.shields.io/badge/-NumPy-000?logo=numpy" alt="NumPy" />
-</p>
-
-<p align="center">
-  <!-- DevOps, Systems & Security -->
-  <img src="https://img.shields.io/badge/-Docker-000?logo=docker" alt="Docker" />
-  <img src="https://img.shields.io/badge/-Git-000?logo=git" alt="Git" />
-  <img src="https://img.shields.io/badge/-Linux-000?logo=linux" alt="Linux" />
-  <img src="https://img.shields.io/badge/-CachyOS-000?logo=cachyos" alt="CachyOS" />
-  <img src="https://img.shields.io/badge/-Wireshark-000?logo=wireshark" alt="Wireshark" />
-</p>
-
----
+<br />
 
 <p align="center">
   <!-- GitHub Stats Card -->
@@ -76,10 +74,3 @@
     <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=adamnordling&theme=default&hide_border=true&background=ffffff&ring=0969da&fire=ff6600&currStreakNum=000000" width="48%" />
   </picture>
 </p>
-
----
-
-<p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=adamnordling.profile" alt="visitors" />
-</p>
-
