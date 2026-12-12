@@ -6,21 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adamnordling/">LinkedIn</a>
-</p>
-
-<br />
-
-<h2 align="center"><a href="https://adamnordling.se">adamnordling.se</a></h2>
-
-<p align="center">
-  My portfolio: the projects, studies and work behind this profile.
-</p>
-
-<p align="center">
-  <a href="https://adamnordling.se">
-    <img src="https://img.shields.io/badge/Visit_my_portfolio-%E2%86%92-58a6ff?style=for-the-badge&labelColor=0d1117" alt="Visit my portfolio" height="36" />
-  </a>
+  <a href="https://adamnordling.se"><img src="https://img.shields.io/badge/Visit_my_portfolio-58a6ff?style=for-the-badge" alt="Visit my portfolio" height="34" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/adamnordling/"><img src="https://img.shields.io/badge/LinkedIn-30363d?style=for-the-badge" alt="LinkedIn" height="34" /></a>
 </p>
 
 <br />
