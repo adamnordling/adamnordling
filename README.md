@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://adamnordling.se"><img src="https://img.shields.io/badge/Visit_my_portfolio-58a6ff?style=for-the-badge" alt="Visit my portfolio" height="34" /></a>
+  <a href="https://adamnordling.se" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Visit_my_portfolio-58a6ff?style=for-the-badge" alt="Visit my portfolio" height="34" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/adamnordling/"><img src="https://img.shields.io/badge/LinkedIn-30363d?style=for-the-badge" alt="LinkedIn" height="34" /></a>
+  <a href="https://www.linkedin.com/in/adamnordling/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-30363d?style=for-the-badge" alt="LinkedIn" height="34" /></a>
 </p>
 
 <br />
@@ -16,15 +16,15 @@
 <table align="center">
   <tr>
     <td width="33%" valign="top">
-      <h3 align="center"><a href="https://everything.adamnordling.se">Everything</a></h3>
+      <h3 align="center"><a href="https://everything.adamnordling.se" target="_blank" rel="noopener noreferrer">Everything</a></h3>
       <p align="center">A suite of browser tools that run on your own device. TypeScript, Vite, WebAssembly.</p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center"><a href="https://opennutrition.adamnordling.se">OpenNutrition</a></h3>
+      <h3 align="center"><a href="https://opennutrition.adamnordling.se" target="_blank" rel="noopener noreferrer">OpenNutrition</a></h3>
       <p align="center">A free, open source nutrition tracker built to show the full picture.</p>
     </td>
     <td width="33%" valign="top">
-      <h3 align="center"><a href="https://arxiv.org/abs/2606.10938">Master's thesis</a></h3>
+      <h3 align="center"><a href="https://arxiv.org/abs/2606.10938" target="_blank" rel="noopener noreferrer">Master's thesis</a></h3>
       <p align="center">Selecting trajectories for data augmentation. Python, Optuna, UMAP.</p>
     </td>
   </tr>
