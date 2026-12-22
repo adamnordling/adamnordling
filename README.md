@@ -1,92 +1,59 @@
-<h1 align="center">Adam Nordling</h1>
+<a href="https://adamnordling.se/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/banner-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/banner-light.svg" alt="Adam Nordling, software engineer in Växjö, Sweden" width="100%"></picture></a>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Software+engineer+in+V%C3%A4xj%C3%B6%2C+Sweden;Idea+to+something+that+runs;Security+in+mind+from+the+start" alt="Typing animation" />
+<a href="https://adamnordling.se/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-portfolio-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-portfolio-light.svg" alt="Portfolio" width="150"></picture></a>&nbsp;
+<a href="https://www.linkedin.com/in/adamnordling"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-linkedin-light.svg" alt="LinkedIn" width="150"></picture></a>&nbsp;
+<a href="https://adamnordling.se/assets/resume-en.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-cv-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-cv-light.svg" alt="CV" width="150"></picture></a>&nbsp;
+<a href="https://orcid.org/0009-0004-3989-6796"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-orcid-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-orcid-light.svg" alt="ORCID" width="150"></picture></a>
 </p>
 
 <p align="center">
-  Software engineer in Växjö, Sweden. MSc in Software Technology, BSc in Network Security.<br />
-  I like taking things all the way from idea to something that runs, with security in mind from the start.
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/dune-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/dune-light.svg" alt="My contributions over the last year, drawn as a sand dune" width="804"></picture>
 </p>
 
 <p align="center">
-  <a href="https://adamnordling.se"><img src="https://img.shields.io/badge/Visit_my_portfolio-58a6ff?style=for-the-badge" alt="Visit my portfolio" height="34" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/adamnordling/"><img src="https://img.shields.io/badge/LinkedIn-30363d?style=for-the-badge&logo=linkedin" alt="LinkedIn" height="34" /></a>
-  &nbsp;
-  <a href="https://github.com/adamnordling"><img src="https://img.shields.io/badge/GitHub-30363d?style=for-the-badge&logo=github" alt="GitHub" height="34" /></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/numbers-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/numbers-light.svg" alt="Commits, best day, active days, repositories, issues and stars" width="400"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/streaks-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/streaks-light.svg" alt="Contributions in the last 7 days, current streak and longest streak" width="400"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/weekdays-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/weekdays-light.svg" alt="Contributions by weekday" width="400"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/languages-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/languages-light.svg" alt="Most used languages" width="400"></picture>
 </p>
+
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/title-skills-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/title-skills-light.svg" alt="Skills" width="400"></picture></h3>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/adamnordling?style=flat-square&label=Followers&color=58a6ff" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/adamnordling?style=flat-square&label=Stars&color=58a6ff" alt="Stars" />
-  <img src="https://img.shields.io/github/last-commit/adamnordling/adamnordling?style=flat-square&label=Profile+README&color=58a6ff" alt="Last profile update" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/skills-languages-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/skills-languages-light.svg" alt="Languages: Python, Java, TypeScript, JavaScript, C++, C, CUDA, SQL, Bash, HTML, CSS, LaTeX" width="400"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/skills-ai-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/skills-ai-light.svg" alt="AI &amp; data: TensorFlow, Keras, scikit-learn, Optuna, UMAP, MoveNet, Pandas, NumPy, PyArrow, Jupyter, Plotly, Data mining" width="400"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/skills-web-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/skills-web-light.svg" alt="Web &amp; cloud: Node.js, Express, Angular, Flask, Vite, WebSockets, MongoDB, MySQL, Docker, Cloudflare, GitLab CI, Actions" width="400"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/skills-security-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/skills-security-light.svg" alt="Security &amp; engineering: Wireshark, OWASP, Cryptography, Firewalls, Wireless, Forensics, Linux, Sockets, Compilers, UML, Formal proofs, Scrum" width="400"></picture>
 </p>
 
-<br />
-
-<table align="center">
-  <tr>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://everything.adamnordling.se">Everything</a></h3>
-      <p align="center">A suite of browser tools that run on your own device.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      </p>
-      <p align="center"><a href="https://everything.adamnordling.se">Open project →</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://opennutrition.adamnordling.se">OpenNutrition</a></h3>
-      <p align="center">A free, open source nutrition tracker built to show the full picture.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/TypeScript_(strict)-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript strict" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-        <img src="https://img.shields.io/badge/CSS_Layers-264de4?style=flat-square&logo=css&logoColor=white" alt="CSS Layers" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      </p>
-      <p align="center"><a href="https://opennutrition.adamnordling.se">Open project →</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3 align="center"><a href="https://arxiv.org/abs/2606.10938">Master's thesis</a></h3>
-      <p align="center">Selecting trajectories for data augmentation.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Optuna-1F77B4?style=flat-square" alt="Optuna" />
-        <img src="https://img.shields.io/badge/UMAP-000000?style=flat-square" alt="UMAP" />
-      </p>
-      <p align="center"><a href="https://arxiv.org/abs/2606.10938">Read on arXiv →</a></p>
-    </td>
-  </tr>
-</table>
-
-<br />
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/title-projects-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/title-projects-light.svg" alt="Projects" width="400"></picture></h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjava%2Cts%2Cjs%2Ccpp%2Cc%2Cbash%2Cnodejs%2Cexpress%2Cangular%2Cflask%2Cmongodb%2Cmysql%2Ctensorflow%2Cdocker%2Cgit%2Cgitlab%2Clinux&perline=9&theme=dark" />
-    <img alt="Python, Java, TypeScript, JavaScript, C++, C, Bash, Node.js, Express, Angular, Flask, MongoDB, MySQL, TensorFlow, Docker, Git, GitLab, Linux" src="https://skillicons.dev/icons?i=py%2Cjava%2Cts%2Cjs%2Ccpp%2Cc%2Cbash%2Cnodejs%2Cexpress%2Cangular%2Cflask%2Cmongodb%2Cmysql%2Ctensorflow%2Cdocker%2Cgit%2Cgitlab%2Clinux&perline=9&theme=light" />
-  </picture>
+<a href="https://everything.adamnordling.se/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-everything-dark.webp"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-everything-light.webp" alt="Everything. A dashboard for the day and 30+ focused tools for everyday life and development. No accounts or ads, and files stay on your device. TypeScript · Vite · WebAssembly. Open the app" width="265" align="top"></picture></a>
+<a href="https://github.com/adamnordling/master-thesis-trajectory-data-augmentation"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-thesis-dark.webp"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-thesis-light.webp" alt="Trajectory ML Augmentation. My master’s thesis: choosing which trajectories to augment with active selection strategies, instead of picking them at random. Python · Optuna · UMAP. View the code" width="265" align="top"></picture></a>
+<a href="https://opennutrition.adamnordling.se/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-opennutrition-dark.webp"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-opennutrition-light.webp" alt="Open Nutrition. A free nutrition tracker, in development, that shows every nutrient beyond calories and how much of it your body absorbs. TypeScript · Vite · CSS layers. Open the app" width="265" align="top"></picture></a><br>
+<a href="https://github.com/adamnordling/everything"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-everything-link-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-everything-link-light.svg" alt="everything on GitHub" width="265" align="top"></picture></a>
+<a href="https://arxiv.org/abs/2606.10938"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-thesis-link-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-thesis-link-light.svg" alt="Thesis paper on arXiv" width="265" align="top"></picture></a>
+<a href="https://github.com/adamnordling/open_nutrition"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-opennutrition-link-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/project-opennutrition-link-light.svg" alt="open_nutrition on GitHub" width="265" align="top"></picture></a>
 </p>
 
-<br />
+<h3 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/title-education-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/title-education-light.svg" alt="Education" width="400"></picture></h3>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=adamnordling&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=adamnordling&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=24292f&icon_color=0969da" />
-    <img alt="GitHub Stats" src="https://github-readme-stats-fast.vercel.app/api?username=adamnordling&show_icons=true&theme=default&hide_border=true&bg_color=ffffff&title_color=0969da&text_color=24292f&icon_color=0969da" width="48%" />
-  </picture>
-  &nbsp;
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=adamnordling&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=ff6600&currStreakNum=ffffff" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=adamnordling&theme=default&hide_border=true&background=ffffff&ring=0969da&fire=ff6600&currStreakNum=000000" />
-    <img alt="GitHub Streak" src="https://github-readme-streak-stats.herokuapp.com/?user=adamnordling&theme=default&hide_border=true&background=ffffff&ring=0969da&fire=ff6600&currStreakNum=000000" width="48%" />
-  </picture>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=adamnordling&style=flat-square&color=blue&label=Profile+views" alt="Profile views" />
-</p>
+<div align="center">
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/degree-msc-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/degree-msc-light.svg" alt="M.Sc. Software Technology, Linnaeus University, 2023 – 2026, 120 credits, 16 courses" width="640" align="middle"></picture></summary>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/courses-msc-1-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/courses-msc-1-light.svg" alt="Systems Modeling and Simulation (4DV650), Code Transformation and Interpretation (4DV507), Project in Model-based Development (4DV651), Formal Methods (4DV701), Selected Topics in Computer Science (4DV504), Machine Learning (4DV660), Parallel Computing (4DV657), Project in Data Intensive Systems (4DV652), Deep Machine Learning (4DV661)" width="400" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/courses-msc-2-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/courses-msc-2-light.svg" alt="Lean Startup (2DV614), Information Visualization (4DV805), Data Mining (4DV510), Project in Visualization and Data Analysis (4DV807), Advanced Visualization (4DV806), Scientific Methods in Computer Science (4DV502), Master's Thesis in Computer Science (5DV50E)" width="400" align="top"></picture><br>
+<a href="https://www.diva-portal.org/smash/record.jsf?pid=diva2%3A2057524"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-diva-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-diva-light.svg" alt="Thesis on DiVA" width="200"></picture></a>&nbsp;
+<a href="https://arxiv.org/abs/2606.10938"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-arxiv-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-arxiv-light.svg" alt="Thesis on arXiv" width="200"></picture></a>
+</details>
+<details>
+<summary><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/degree-bsc-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/degree-bsc-light.svg" alt="B.Sc. Network Security, Linnaeus University, 2020 – 2023, 180 credits, 22 courses" width="640" align="middle"></picture></summary>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/courses-bsc-1-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/courses-bsc-1-light.svg" alt="Basic Mathematics for Computer Scientists (1MA441), Introduction to Programming (1DV501), Computer Security (1DV700), Technical Information and Communication (1DV510), Database Technology (1DV503), Object-Oriented Programming (1DV502), Discrete Mathematics (1MA462), Project Course in Computer Science (1DV508), Computer Technology I (1DT301), Object Oriented Analysis and Design using UML (1DV607), Operating Systems (1DV512)" width="400" align="top"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/courses-bsc-2-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/courses-bsc-2-light.svg" alt="Web Technology 1 (1ME321), Computer Networks - An Introduction (1DV701), Cryptography and Coding Theory (1MA464), Internet Security (2DV702), Systems Administration (1DV721), Current Topics within Computer Science (2DV505), Mobile and Wireless Data Security (2DV703), Digital Forensics (2DV704), Web Programming (1DV528), Web Technology 2 (1ME322), Degree Project at Bachelor Level (2DV50E)" width="400" align="top"></picture><br>
+<a href="https://diva-portal.org/smash/record.jsf?pid=diva2%3A1764518"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-diva-dark.svg"><img src="https://raw.githubusercontent.com/adamnordling/adamnordling/HEAD/assets/link-diva-light.svg" alt="Thesis on DiVA" width="200"></picture></a>
+</details>
+</div>
